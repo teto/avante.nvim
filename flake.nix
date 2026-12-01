@@ -246,6 +246,11 @@
         }
       );
 
+      homeModules = {
+        avante = import ./nix/home-manager.nix { inherit self; };
+        default = self.homeModules.avante;
+      };
+
       apps = forAllSystems (system: {
         rag-service = {
           type = "app";
