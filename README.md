@@ -348,6 +348,9 @@ or you can also leverage the avante flake's home-manager module:
 {
   imports = [ inputs.avante.homeModules.default ];
   programs.avante.enable = true;
+  # optional: enable the mcphub.nvim integration (needs `mcp-hub` in PATH,
+  # or set `programs.avante.mcphub.hubPackage`)
+  programs.avante.mcphub.enable = true;
 }
 ```
 
