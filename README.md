@@ -326,6 +326,8 @@ end)
 
   <summary><a href="https://github.com/nix-community/home-manager">Home Manager</a></summary>
 
+Standalone instructions:
+
 ```nix
 programs.neovim = {
   plugins = [
@@ -338,6 +340,15 @@ programs.neovim = {
     }
   ];
 };
+```
+
+or you can also leverage the avante flake's home-manager module:
+
+```nix
+{
+  imports = [ inputs.avante.homeModules.default ];
+  programs.avante.enable = true;
+}
 ```
 
 </details>
